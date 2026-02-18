@@ -1,0 +1,14 @@
+services\AiBridgeService$2.class
+models\TransactionRequest.class
+services\FinanceService.class
+services\AiBridgeService$1.class
+services\ReportService.class
+models\AssistantResponse.class
+controllers\AssistantController.class
+services\AiBridgeService.class
+MainApplication.class
+controllers\FinanceController.class
+services\AiBridgeService$3.class
+services\DatabaseService.class
+controllers\ReportController.class
+models\AssistantRequest.class
